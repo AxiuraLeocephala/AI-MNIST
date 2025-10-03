@@ -1,0 +1,2 @@
+# AI-MNIST
+Песочница MNIST
